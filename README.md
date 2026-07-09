@@ -1,5 +1,5 @@
 # Automate-data-cleaning-and-reporting-workflows.
-# 📊 Data Cleaning & Reporting Automation using Power BI
+#  Data Cleaning & Reporting Automation using Power BI
 
 ##  Project Overview
 
